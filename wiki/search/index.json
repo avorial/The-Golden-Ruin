@@ -2435,6 +2435,31 @@
     "excerpt": "# Émile Zola <div class=\"wiki-layout\"> <div class=\"wiki-main\"> <section class=\"wiki-section\"> <h2>At The Table</h2> <p>Émile Zola observes society like an autopsy conducted in public. Success has made him easier to approach and harder to contradict, with the bearing of a man who survived scandal and"
   },
   {
+    "id": "11:Empty-Sheets",
+    "campaignId": 11,
+    "campaignName": "The Golden Ruin",
+    "slug": "Empty-Sheets",
+    "title": "Empty Sheets",
+    "category": "character",
+    "summary": "A ready-to-fill Paris character sheet for The Yellow King RPG.",
+    "tags": [
+      "pc",
+      "character",
+      "sheet"
+    ],
+    "aliases": [],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [],
+    "playerLinks": [],
+    "backlinks": [],
+    "keyLinks": [],
+    "cover": "/wiki/media/REPLACE.jpg",
+    "excerpt": "# Empty Sheets ```yellow-king-paris-sheet name: player: field: drive: pushes: 2 investigative: - - - - general: Athletics: Composure: Fighting: First Aid: Health: Mechanics: Preparedness: Riding: Sense Trouble: Sneaking: relyOn: seekToProtect: peculiarBusiness: ```"
+  },
+  {
     "id": "11:English-Chapel-of-Passy",
     "campaignId": 11,
     "campaignName": "The Golden Ruin",
