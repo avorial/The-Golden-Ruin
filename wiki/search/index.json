@@ -2113,31 +2113,6 @@
     "excerpt": "# Dr. Ludwig Weiss <div class=\"wiki-layout\"> <div class=\"wiki-main\"> <section class=\"wiki-section\"> <h2>At The Table</h2> <p>Dr. Ludwig Weiss is an elderly Austrian physician whose age seems to have settled into him rather than defeated him. He is thin, stooped, white-haired, and immaculately dresse"
   },
   {
-    "id": "11:Dr-Theodore-Blackwell-Sam",
-    "campaignId": 11,
-    "campaignName": "The Golden Ruin",
-    "slug": "Dr-Theodore-Blackwell-Sam",
-    "title": "Dr. Theodore Blackwell (Sam)",
-    "category": "character",
-    "summary": "A ready-to-fill Paris character sheet for The Yellow King RPG.",
-    "tags": [
-      "pc",
-      "character",
-      "sheet"
-    ],
-    "aliases": [],
-    "visibility": "players",
-    "approvalStatus": "approved",
-    "text": "",
-    "playerText": "",
-    "links": [],
-    "playerLinks": [],
-    "backlinks": [],
-    "keyLinks": [],
-    "cover": "/wiki/media/REPLACE.jpg",
-    "excerpt": "# Dr. Theodore Blackwell (Sam) ```yellow-king-paris-sheet name: Dr. Theodore Blackwell player: Sam field: former med student / Landscape Painter drive: Rationalism pushes: 2 investigative: - Art History - Natural History - Assess Honesty - Photography - Negotiation - Painting - Research general: Ath"
-  },
-  {
     "id": "11:Ecole-des-Beaux-Arts",
     "campaignId": 11,
     "campaignName": "The Golden Ruin",
