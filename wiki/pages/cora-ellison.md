@@ -11,8 +11,9 @@ approvalStatus: approved
 knownToPlayers: true
 keyLinks: []
 aliases: []
-lastEditedBy: Yoshi
+lastEditedBy: patricthomas
 sourceImport: demo
+parent: Artists-and-Bohemians
 ---
 
 # Cora Ellison
