@@ -1,6 +1,6 @@
 ---
-category: character
-type: character
+category: npc
+type: npc
 name: Cora Ellison
 summary: Theatre critic. A sample player character.
 tags:
