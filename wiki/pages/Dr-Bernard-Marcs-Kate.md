@@ -9,14 +9,14 @@ tags:
   - character
   - sheet
 visibility: players
-approvalStatus: unapproved
+approvalStatus: approved
 knownToPlayers: true
 keyLinks:
   - Henry-Pirece-Laura
 aliases:
   - Bernard Marcs
   - Dr. Bernard Marcs
-lastEditedBy: AI via MCP
+lastEditedBy: GM review via MCP
 ---
 
 # Dr. Bernard Marcs
