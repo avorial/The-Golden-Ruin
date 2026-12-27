@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:05:29.276Z",
+  "generatedAt": "2026-12-27T23:35:06.577Z",
   "pages": [
     {
       "id": "location-10th-Arrondissement",
@@ -1518,6 +1518,33 @@
       "approvalStatus": "approved",
       "keyLinks": [],
       "parent": "Paris-Outskirts"
+    },
+    {
+      "id": "character-Dr-Bernard-Marcs-Kate",
+      "title": "Dr. Bernard Marcs (Kate)",
+      "path": "wiki/pages/Dr-Bernard-Marcs-Kate.md",
+      "type": "character",
+      "tags": [
+        "pc",
+        "character",
+        "sheet"
+      ],
+      "links": [
+        "character-Henry-Pirece-Laura"
+      ],
+      "playerLinks": [
+        "character-Henry-Pirece-Laura"
+      ],
+      "aliases": [
+        "Bernard Marcs",
+        "Dr. Bernard Marcs"
+      ],
+      "summary": "Kate's Paris character, a portrait painter and surgeon at Bellevue with a disturbing experience in the morgue.",
+      "visibility": "players",
+      "approvalStatus": "approved",
+      "keyLinks": [
+        "Henry-Pirece-Laura"
+      ]
     },
     {
       "id": "npc-Dr-Georges-Bonnet",

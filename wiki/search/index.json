@@ -1970,6 +1970,39 @@
     "excerpt": "# Dépôt de Mendicité ## Overview It houses about three thousand poor, sick, elderly, and unhoused people, some voluntary and some sentenced for vagrancy. Hat or ribbon colors distinguish the two groups. ## Historical Background Un dépôt de mendicité était un établissement de « réclusion des mendiant"
   },
   {
+    "id": "11:Dr-Bernard-Marcs-Kate",
+    "campaignId": 11,
+    "campaignName": "The Golden Ruin",
+    "slug": "Dr-Bernard-Marcs-Kate",
+    "title": "Dr. Bernard Marcs (Kate)",
+    "category": "character",
+    "summary": "Kate's Paris character, a portrait painter and surgeon at Bellevue with a disturbing experience in the morgue.",
+    "tags": [
+      "pc",
+      "character",
+      "sheet"
+    ],
+    "aliases": [
+      "Bernard Marcs",
+      "Dr. Bernard Marcs"
+    ],
+    "visibility": "players",
+    "approvalStatus": "approved",
+    "text": "",
+    "playerText": "",
+    "links": [
+      "Henry-Pirece-Laura"
+    ],
+    "playerLinks": [
+      "Henry-Pirece-Laura"
+    ],
+    "backlinks": [],
+    "keyLinks": [
+      "Henry-Pirece-Laura"
+    ],
+    "excerpt": "# Dr. Bernard Marcs ## Background Dr. Bernard Marcs is a portrait painter and a surgeon at Bellevue. He speaks decent French and knows some German words. His drive is Seeker. ```yellow-king-paris-sheet name: Dr. Bernard Marcs player: Kate field: Portrait Painter drive: Seeker pushes: 2 investigative"
+  },
+  {
     "id": "11:Dr-Georges-Bonnet",
     "campaignId": 11,
     "campaignName": "The Golden Ruin",
@@ -2805,6 +2838,7 @@
     "links": [],
     "playerLinks": [],
     "backlinks": [
+      "Dr-Bernard-Marcs-Kate",
       "Session-One-Notes",
       "Session-Three-Notes",
       "Session-Two-Notes"
