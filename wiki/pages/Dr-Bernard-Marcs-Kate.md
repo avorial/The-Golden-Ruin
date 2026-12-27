@@ -2,14 +2,20 @@
 category: character
 type: character
 name: Dr. Bernard Marcs (Kate)
-summary: ""
+summary: Kate's Paris character, a portrait painter and surgeon at Bellevue with
+  a disturbing experience in the morgue.
 tags:
+  - pc
   - character
-visibility: gm
+  - sheet
+visibility: players
 approvalStatus: unapproved
-knownToPlayers: false
-keyLinks: []
-aliases: []
+knownToPlayers: true
+keyLinks:
+  - Henry-Pirece-Laura
+aliases:
+  - Bernard Marcs
+  - Dr. Bernard Marcs
 lastEditedBy: AI via MCP
 ---
 
