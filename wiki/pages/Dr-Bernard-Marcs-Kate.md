@@ -16,14 +16,14 @@ keyLinks:
 aliases:
   - Bernard Marcs
   - Dr. Bernard Marcs
-lastEditedBy: GM review via MCP
+lastEditedBy: Junebug
 ---
 
 # Dr. Bernard Marcs
 
 ## Background
 
-Dr. Bernard Marcs is a portrait painter and a surgeon at Bellevue. He speaks decent French and knows some German words. His drive is Seeker.
+Dr. Bernard Marcs is an anatomical portrait painter of medical textbooks and a surgeon at Bellevue. He speaks decent French and knows some German words. His drive is a seeker.
 
 ```yellow-king-paris-sheet
 name: Dr. Bernard Marcs
